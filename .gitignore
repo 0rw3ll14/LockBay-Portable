@@ -1,0 +1,16 @@
+# Nunca subir bóvedas, exportaciones ni copias
+*.vault
+*.vault.bak
+*.lockbay
+lockbay.prefs.json
+lockbay-data/
+backups/
+exports/
+# Los binarios van en Releases, no en el repositorio
+*.exe
+*.dll
+*.zip
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
