@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><strong>Descargar la última versión</strong></a> ·
+  <a href="https://github.com/0rw3ll14/LockBay-Portable/releases/latest"><strong>Descargar la última versión</strong></a> ·
   <a href="SECURITY.md">Seguridad</a> ·
   <a href="CHANGELOG.md">Cambios</a> ·
   <a href="#english">English</a>
@@ -52,7 +52,7 @@ Las capturas usan datos de demostración: los nombres, correos y tarjetas son in
 
 ## Descargar y usar
 
-1. Descarga `Lockbay-Portable-Windows.zip` desde [Releases](../../releases/latest).
+1. Descarga `Lockbay-Portable-Windows.zip` desde [Releases](https://github.com/0rw3ll14/LockBay-Portable/releases/latest).
 2. Descomprímelo donde quieras, por ejemplo en un USB. Tiene que ser una carpeta en la que se pueda escribir (no «Archivos de programa»).
 3. Abre `Lockbay.exe` y crea tu contraseña maestra.
 
@@ -93,7 +93,7 @@ Cifrado XChaCha20-Poly1305 con clave derivada por Argon2id (64 MiB; 256 MiB en e
 
 ## Informar de un problema
 
-Abre una [incidencia](../../issues). **No incluyas nunca contraseñas, tu bóveda ni datos personales.** Los fallos de seguridad se comunican en privado, como explica [SECURITY.md](SECURITY.md).
+Abre una [incidencia](https://github.com/0rw3ll14/LockBay-Portable/issues). **No incluyas nunca contraseñas, tu bóveda ni datos personales.** Los fallos de seguridad se comunican en privado, como explica [SECURITY.md](SECURITY.md).
 
 ## Licencia y créditos
 
@@ -115,4 +115,4 @@ What sets it apart:
 - **Domino effect**: a map of which accounts depend on each email, phone or "Sign in with Google". Click a node to see everything that would fall.
 - **Payment methods**: cards, bank accounts and wallets linked to the accounts that use them, with expiry warnings and subscription totals.
 
-Download the zip from [Releases](../../releases/latest), unzip it to a writable folder and open `Lockbay.exe`. The app is available in English (Settings › Appearance and language, or on the lock screen). Security details are in [SECURITY.md](SECURITY.md) (Spanish).
+Download the zip from [Releases](https://github.com/0rw3ll14/LockBay-Portable/releases/latest), unzip it to a writable folder and open `Lockbay.exe`. The app is available in English (Settings › Appearance and language, or on the lock screen). Security details are in [SECURITY.md](SECURITY.md) (Spanish).
